@@ -31,6 +31,7 @@
     "dist/infrastructure/markdown/markdown-parser.js",
     "dist/retrieval/document-page.js",
     "dist/retrieval/documentation-input.error.js",
+    "dist/retrieval/search-excerpt.js",
     "dist/retrieval/search-input.js",
     "dist/retrieval/search.constants.js",
     "dist/retrieval/fusion/reciprocal-rank-fusion.js",
